@@ -5,21 +5,21 @@
 class ZlibCli < Formula
   desc "A CLI for Z-Library"
   homepage "https://github.com/heartleo/zlib"
-  version "0.0.17"
+  version "0.0.18"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_x86_64.tar.gz"
-      sha256 "30f9f5afd61ec97bdc26d64e9241181b1c2137c4b097129631c97c5ee74d5b97"
+      url "https://github.com/heartleo/zlib/releases/download/v0.0.18/zlib_0.0.18_darwin_x86_64.tar.gz"
+      sha256 "00a2b1ba3ee584bd6378d53530e9f9448b3b6530ee6cd86e9b5f67015e34efcb"
 
       define_method(:install) do
         bin.install "zlib"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_arm64.tar.gz"
-      sha256 "573bb05c378b0da7cb33d113a6c47f900f4d285a32ef21e1072bfaf258be10cf"
+      url "https://github.com/heartleo/zlib/releases/download/v0.0.18/zlib_0.0.18_darwin_arm64.tar.gz"
+      sha256 "96d3b1bcb521659158166b902b1f6e159136a94cc447ade521797a0d8abeff71"
 
       define_method(:install) do
         bin.install "zlib"
@@ -29,15 +29,15 @@ class ZlibCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_x86_64.tar.gz"
-      sha256 "c2c18eca191bedef7af965f1cb268b00960e595c2d43814813e2798c28bcb5f9"
+      url "https://github.com/heartleo/zlib/releases/download/v0.0.18/zlib_0.0.18_linux_x86_64.tar.gz"
+      sha256 "517c56fccd903439c2ccb113003b70e76a97b79e48285e82ad7c3b54e2afb961"
       define_method(:install) do
         bin.install "zlib"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_arm64.tar.gz"
-      sha256 "59b9bf33dd4adfc92f5cebd359ebe40b509bb33cd03c6a29c6a10b0960778af1"
+      url "https://github.com/heartleo/zlib/releases/download/v0.0.18/zlib_0.0.18_linux_arm64.tar.gz"
+      sha256 "598f072bdf8ee204eaa3acc09af8b93f7f15b31134f264cffeb485fd5f429c19"
       define_method(:install) do
         bin.install "zlib"
       end
